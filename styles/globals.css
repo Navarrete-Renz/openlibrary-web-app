@@ -1,0 +1,18 @@
+.btn-favourite {
+  color: white;
+  background-color: transparent;
+  border: 1px solid #0d6efd;
+}
+
+.btn-favourite:hover {
+  background-color: #0d6efd;
+  color: white;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2); 
+  transition: all 0.3s ease-in-out; 
+  text-decoration: none;
+}
+
